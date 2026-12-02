@@ -13,37 +13,56 @@ let choixOrdinateur =shifumi[ordinateur]
 let scoreJ = 0
 // je cree une variable score pour l'ordinateur
 let scoreIA = 0
+//je cree une variable pour les manches
+let manche = 1
 
 // je cree plusieurs conditions quand le joueur choisi pierre
 if (joueur == "Pierre" && choixOrdinateur=="Ciseaux"){
     scoreJ++
-    console.log("Manche gagné pour le Joueur")
+    alert("Manche gagné pour le Joueur")
+    manche++
 }else if (joueur == "Pierre" && choixOrdinateur=="Feuille"){
     scoreIA++
-    console.log("Manche gagné pour l'ordinateur")
+    alert("Manche gagné pour l'ordinateur")
+    manche++
 }else if(joueur == "Pierre" && choixOrdinateur=="Pierre"){
-    console.log("Egalité Recommencez la manche")
+    alert("Egalité Recommencez la manche")
+    manche++
 }
 
 // je cree plusieurs conditions quand le joueur choisi Feuille
 if (joueur == "Feuille" && choixOrdinateur=="Pierre"){
     scoreJ++
-    console.log("Manche gagné pour le Joueur")
+    alert("Manche gagné pour le Joueur")
+    manche++
 }else if (joueur == "Feuille" && choixOrdinateur=="Ciseaux"){
     scoreIA++
-    console.log("Manche gagné pour l'ordinateur")
+    alert("Manche gagné pour l'ordinateur")
+    manche++
 }else if(joueur == "Feuille" && choixOrdinateur=="Feuille"){
-    console.log("Egalité Recommencez la manche")
+    alert("Egalité Recommencez la manche")
+    manche++
 }
 
 // je cree plusieurs conditions quand le joueur choisi Ciseaux
 if (joueur == "Ciseaux" && choixOrdinateur=="Feuille"){
     scoreJ++
-    console.log("Manche gagné pour le Joueur")
+    alert("Manche gagné pour le Joueur")
+    manche++
 }else if (joueur == "Ciseaux" && choixOrdinateur=="Pierre"){
     scoreIA++
-    console.log("Manche gagné pour l'ordinateur")
+    alert("Manche gagné pour l'ordinateur")
+    manche++
 }else if(joueur == "Ciseaux" && choixOrdinateur=="Ciseaux"){
-    console.log("Egalité Recommencez la manche")
+    alert("Egalité Recommencez la manche")
+    manche++
 }
 
+
+/*
+
+if(scoreJ==3){
+    alert("Bravo Vous avez gagné")
+}else{
+    alert("Perdu, l'ordinateur a gagné")
+}*/
